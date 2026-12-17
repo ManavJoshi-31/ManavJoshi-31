@@ -163,7 +163,7 @@ A web-based forensic evidence platform that keeps digital evidence tamper-eviden
 | Recognition | Details |
 |:---|:---|
 | **Academic Performance** | CPI 9.27 at Dharmsinh Desai University · HSC 98.42 percentile (2024) · SSC 98.32 percentile (2022) |
-| **Problem Solving** | 250+ problems solved on LeetCode · Max rating 1544 |
+| **Problem Solving** | 300+ problems solved on LeetCode · Max rating 1555 |
 | **DU Hacks 5.0** | 36-hour national-level hackathon by GDG DDU · built an AI Scholarship Finder (January 2026) |
 | **Hackathons & Contests** | Participant: Odoo Hackathon (July 2025) · WinterSpark (December 2025) · CodeClash 2.0 (February 2026) |
 
